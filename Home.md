@@ -8,5 +8,5 @@
 
 4. **MVP** co i jak
 
-5. **Rx Java** 
+5. **Rx Java 2** 
 
